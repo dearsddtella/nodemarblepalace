@@ -5,7 +5,6 @@
 #include <vector>
 
 void rotate_array_three_reversals();
-void find_duplicate_by_xor();
 void compute_heron_area_scaled();
 void measure_largest_plus_sign();
 

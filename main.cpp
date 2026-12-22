@@ -6,7 +6,6 @@ extern "C" void silver_quartz();
 
 static void run_ops() {
     rotate_array_three_reversals();
-    find_duplicate_by_xor();
     compute_heron_area_scaled();
     measure_largest_plus_sign();
 }

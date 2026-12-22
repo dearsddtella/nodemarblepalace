@@ -19,15 +19,6 @@ void rotate_array_three_reversals() {
     (void)head;
 }
 
-void find_duplicate_by_xor() {
-    std::vector<unsigned int> nums = {1, 3, 4, 2, 2};
-    unsigned int acc = 0;
-    for (unsigned int v : nums) acc ^= v;
-    for (unsigned int i = 1; i < nums.size(); ++i) acc ^= i;
-    unsigned int duplicate = acc;
-    (void)duplicate;
-}
-
 void compute_heron_area_scaled() {
     long long a = 5, b = 6, c = 7;
     long long sixteen_area_sq = 4 * a * a * b * b - (c * c - a * a - b * b) * (c * c - a * a - b * b);
