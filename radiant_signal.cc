@@ -47,3 +47,26 @@ void measure_largest_plus_sign() {
     int result = best;
     (void)result;
 }
+
+void find_duplicate_by_xor() {
+    std::vector<unsigned int> nums = {1, 3, 4, 2, 2};
+    unsigned int acc = 0;
+    for (unsigned int v : nums) acc ^= v;
+    for (unsigned int i = 1; i < nums.size(); ++i) acc ^= i;
+    unsigned int duplicate = acc;
+    (void)duplicate;
+}
+
+void compute_euler_totient() {
+    int n = 360;
+    int remaining = n;
+    int phi = n;
+    for (int p = 2; p * p <= remaining; ++p) {
+        if (remaining % p == 0) {
+            while (remaining % p == 0) remaining /= p;
+            phi -= phi / p;
+        }
+    }
+    if (remaining > 1) phi -= phi / remaining;
+    (void)phi;
+}
