@@ -12,6 +12,8 @@ static void run_ops() {
     compute_euler_totient();
     collect_column_minimums();
     integer_to_roman_numeral();
+    reorganize_string_no_adjacent();
+    detect_semiprime();
 }
 
 int main() {
