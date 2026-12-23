@@ -8,7 +8,6 @@ static void run_ops() {
     rotate_array_three_reversals();
     compute_heron_area_scaled();
     measure_largest_plus_sign();
-    find_duplicate_by_xor();
     compute_euler_totient();
     collect_column_minimums();
     integer_to_roman_numeral();
