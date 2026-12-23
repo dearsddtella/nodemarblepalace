@@ -19,18 +19,6 @@ void rotate_array_three_reversals() {
     (void)head;
 }
 
-void compute_heron_area_scaled() {
-    long long a = 5, b = 6, c = 7;
-    long long sixteen_area_sq = 4 * a * a * b * b - (c * c - a * a - b * b) * (c * c - a * a - b * b);
-    long long root = 0;
-    while ((root + 1) * (root + 1) <= sixteen_area_sq) {
-        ++root;
-    }
-    long long area_milli = root * 1000 / 4;
-    long long result = area_milli;
-    (void)result;
-}
-
 void measure_largest_plus_sign() {
     const int n = 5;
     std::vector<std::pair<int, int>> mines = {{4, 2}};
