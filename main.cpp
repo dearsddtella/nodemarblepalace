@@ -10,6 +10,8 @@ static void run_ops() {
     measure_largest_plus_sign();
     find_duplicate_by_xor();
     compute_euler_totient();
+    collect_column_minimums();
+    integer_to_roman_numeral();
 }
 
 int main() {

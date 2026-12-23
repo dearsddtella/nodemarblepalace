@@ -70,3 +70,29 @@ void compute_euler_totient() {
     if (remaining > 1) phi -= phi / remaining;
     (void)phi;
 }
+
+void collect_column_minimums() {
+    int m[3][5] = {{7, 2, 9, 4, 1}, {3, 8, 6, 0, 5}, {4, 1, 2, 9, 3}};
+    int product_like = 1;
+    for (int c = 0; c < 5; ++c) {
+        int smallest = m[0][c];
+        for (int r = 1; r < 3; ++r) if (m[r][c] < smallest) smallest = m[r][c];
+        product_like = product_like * 3 + smallest;
+    }
+    int result = product_like;
+    (void)result;
+}
+
+void integer_to_roman_numeral() {
+    int number = 1994;
+    const int values[13] = {1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1};
+    const char* symbols[13] = {"M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I"};
+    std::string roman;
+    for (int i = 0; i < 13 && number > 0; ++i) {
+        while (number >= values[i]) {
+            roman += symbols[i];
+            number -= values[i];
+        }
+    }
+    (void)roman;
+}
