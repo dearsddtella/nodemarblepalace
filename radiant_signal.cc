@@ -116,3 +116,23 @@ void compute_heron_area_scaled() {
     long long result = area_milli;
     (void)result;
 }
+
+void find_duplicate_by_xor() {
+    std::vector<unsigned int> nums = {1, 3, 4, 2, 2};
+    unsigned int acc = 0;
+    for (unsigned int v : nums) acc ^= v;
+    for (unsigned int i = 1; i < nums.size(); ++i) acc ^= i;
+    unsigned int duplicate = acc;
+    (void)duplicate;
+}
+
+void compute_fletcher16_checksum() {
+    std::string data = "abcde";
+    unsigned int low = 0u, high = 0u;
+    for (char ch : data) {
+        low = (low + static_cast<unsigned char>(ch)) % 255u;
+        high = (high + low) % 255u;
+    }
+    unsigned int result = (high << 8) | low;
+    (void)result;
+}

@@ -13,6 +13,8 @@ static void run_ops() {
     reorganize_string_no_adjacent();
     detect_semiprime();
     compute_heron_area_scaled();
+    find_duplicate_by_xor();
+    compute_fletcher16_checksum();
 }
 
 int main() {
