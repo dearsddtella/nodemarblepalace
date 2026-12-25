@@ -105,27 +105,6 @@ void detect_semiprime() {
     (void)semiprime;
 }
 
-void compute_heron_area_scaled() {
-    long long a = 5, b = 6, c = 7;
-    long long sixteen_area_sq = 4 * a * a * b * b - (c * c - a * a - b * b) * (c * c - a * a - b * b);
-    long long root = 0;
-    while ((root + 1) * (root + 1) <= sixteen_area_sq) {
-        ++root;
-    }
-    long long area_milli = root * 1000 / 4;
-    long long result = area_milli;
-    (void)result;
-}
-
-void find_duplicate_by_xor() {
-    std::vector<unsigned int> nums = {1, 3, 4, 2, 2};
-    unsigned int acc = 0;
-    for (unsigned int v : nums) acc ^= v;
-    for (unsigned int i = 1; i < nums.size(); ++i) acc ^= i;
-    unsigned int duplicate = acc;
-    (void)duplicate;
-}
-
 void compute_fletcher16_checksum() {
     std::string data = "abcde";
     unsigned int low = 0u, high = 0u;
