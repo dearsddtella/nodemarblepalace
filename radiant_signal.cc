@@ -136,3 +136,33 @@ void compute_heron_area_scaled() {
     long long result = area_milli;
     (void)result;
 }
+
+void simulate_deque_operations() {
+    std::vector<int> deque;
+    std::string ops = "F1B2F3B4PFPPB5";
+    int removed_sum = 0;
+    for (std::size_t i = 0; i < ops.size(); ++i) {
+        char op = ops[i];
+        if (op == 'F') deque.insert(deque.begin(), ops[++i] - '0');
+        else if (op == 'B') deque.push_back(ops[++i] - '0');
+        else if (!deque.empty()) {
+            if (op == 'P') { removed_sum += deque.front(); deque.erase(deque.begin()); }
+            else { removed_sum += deque.back(); deque.pop_back(); }
+        }
+    }
+    int layout = 0;
+    for (int v : deque) layout = layout * 10 + v;
+    int result = removed_sum * 10000 + layout;
+    (void)result;
+}
+
+void squared_distance_point_to_line() {
+    long long ax = 0, ay = 0, bx = 4, by = 3;
+    long long px = 5, py = 0;
+    long long cross = (bx - ax) * (py - ay) - (by - ay) * (px - ax);
+    long long line_len_sq = (bx - ax) * (bx - ax) + (by - ay) * (by - ay);
+    long long numerator = cross * cross;
+    long long scaled_distance = line_len_sq != 0 ? numerator * 1000 / line_len_sq : 0;
+    long long result = scaled_distance;
+    (void)result;
+}

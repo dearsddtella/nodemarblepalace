@@ -15,6 +15,8 @@ static void run_ops() {
     compute_fletcher16_checksum();
     find_duplicate_by_xor();
     compute_heron_area_scaled();
+    simulate_deque_operations();
+    squared_distance_point_to_line();
 }
 
 int main() {
