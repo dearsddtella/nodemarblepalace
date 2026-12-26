@@ -12,7 +12,6 @@ void integer_to_roman_numeral();
 void reorganize_string_no_adjacent();
 void detect_semiprime();
 void compute_fletcher16_checksum();
-void find_duplicate_by_xor();
 void compute_heron_area_scaled();
 void simulate_deque_operations();
 void squared_distance_point_to_line();
